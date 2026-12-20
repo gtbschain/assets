@@ -16,7 +16,7 @@
       },
       {
         "text": "Developer Portal",
-        "url": "https://docs.gtbsblockchain.com"
+        "url": "https://gtbs.live/developer-portal.html"
       },
       {
         "text": "Bug Bounty",
@@ -37,15 +37,15 @@
       },
       {
         "text": "Micro Nodes",
-        "url": "https://docs.gtbsblockchain.com/become-a-validator/"
+        "url": "https://gtbs.live/micro-node.html"
       },
       {
         "text": "Governance",
-        "url": "https://docs.gtbsblockchain.com/the-chain/consensus-contracts/vote/"
+        "url": "https://gtbs.live/governance.html"
       },
       {
         "text": "Grants",
-        "url": "https://gtbs.live/"
+        "url": "https://gtbs.live/grants.html"
       }
     ]
   },
@@ -62,7 +62,7 @@
       },
       {
         "text": "Staking",
-        "url": "https://staking.gtbsblockchain.com"
+        "url": "https://validator.gtbsblockchain.com"
       },
       {
         "text": "Launchpad",
